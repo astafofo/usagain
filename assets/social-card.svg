@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#292727"/>
+  <rect x="110" y="104" width="980" height="430" rx="9" fill="#383433"/>
+  <path d="M156 150h418v340H156z" fill="#f5f0e5" stroke="#d9d0c3" stroke-width="6"/>
+  <path d="M626 150h418v340H626z" fill="#eee8dc" stroke="#d9d0c3" stroke-width="6"/>
+  <path d="M600 145v350" stroke="#a64e4a" stroke-width="8"/>
+  <rect x="214" y="224" width="160" height="176" transform="rotate(-5 294 312)" fill="#fffdf7"/>
+  <rect x="229" y="235" width="131" height="113" transform="rotate(-5 294 312)" fill="#c9b7a3"/>
+  <circle cx="294" cy="290" r="29" fill="#c88577"/>
+  <path d="M774 226h185v112H774z" transform="rotate(4 866 282)" fill="#f5eeca"/>
+  <text x="865" y="280" text-anchor="middle" fill="#554a43" font-family="Georgia,serif" font-size="25" font-style="italic">we were here</text>
+  <text x="600" y="80" text-anchor="middle" fill="#f5f0e5" font-family="Georgia,serif" font-size="45">Some moments keep finding us.</text>
+  <text x="600" y="590" text-anchor="middle" fill="#d59a8d" font-family="Georgia,serif" font-size="24">US AGAIN · A LITTLE ARCHIVE</text>
+</svg>
