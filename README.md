@@ -2,6 +2,8 @@
 
 A handmade digital scrapbook for photographs, captions, dates, and small stories you want to keep close.
 
+**Live demo:** https://astafofo.github.io/usagain/
+
 ## Features
 
 - Build a book of up to 24 pages with warm, graph, linen, or black paper.
